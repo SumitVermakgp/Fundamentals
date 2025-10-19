@@ -295,12 +295,12 @@ Created to help learners at all levels master Python programming. Whether you're
   <p>
     <strong>Python Programming Fundamentals</strong><br/>
     Created with ❤️ by <strong>Sumit Verma</strong><br/>
-    <em>Masai School - Career-Focused Education</em>
+    <em>Masai School , Industory Mentor</em>
   </p>
   <p>
     <a href="https://www.masaischool.com">🌐 Visit Masai School</a>
   </p>
   <p>
-    <sub>© 2024 Masai School. Educational materials for learning purposes.</sub>
+    <sub>© 2025 Masai School. Educational materials for learning purposes.</sub>
   </p>
 </div>
